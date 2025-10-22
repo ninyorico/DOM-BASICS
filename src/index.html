@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./output.css">
+  <title>Simple Cart System</title>
+</head>
+
+<body class="bg-[#EEEDEB] min-h-screen flex flex-col items-center">
+
+  <h1 class="text-5xl font-bold text-center mt-8 mb-6 text-[#3C3633]">Cart System</h1>
+
+  <div class="flex flex-col md:flex-row gap-8 w-11/12 max-w-7xl">
+
+ 
+    <div class="flex-1 bg-[#E0CCBE] rounded-xl p-6 shadow-md">
+      <h2 class="text-3xl font-semibold mb-4 text-center text-[#3C3633]">Products</h2>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Product: Taho -->
+        <div class="max-w-sm bg-white border border-gray-200 rounded-lg shadow-sm">
+          <img src="./image/tahoo.png" alt="Taho" class="p-8 rounded-t-lg w-full h-56 object-contain" />
+          <div class="px-5 pb-5">
+            <h5 class="text-xl font-semibold tracking-tight text-[#3C3633]">Taho</h5>
+            <p class="text-[#747264] text-sm mb-2">Sweet silken tofu with arnibal and sago pearls</p>
+            <div class="flex items-center justify-between">
+              <span class="text-2xl font-bold text-[#3C3633]">₱25</span>
+              <button class="bg-[#747264] hover:bg-[#3C3633] text-white font-medium rounded-lg text-sm px-4 py-2">
+                Add
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product: Halo-halo -->
+        <div class="max-w-sm bg-white border border-gray-200 rounded-lg shadow-sm">
+          <img src="./image/halo halo.jpg" alt="Halo-halo" class="p-8 rounded-t-lg w-full h-56 object-contain" />
+          <div class="px-5 pb-5">
+            <h5 class="text-xl font-semibold tracking-tight text-[#3C3633]">Halo-halo</h5>
+            <p class="text-[#747264] text-sm mb-2">Refreshing shaved ice dessert with mixed sweets</p>
+            <div class="flex items-center justify-between">
+              <span class="text-2xl font-bold text-[#3C3633]">₱60</span>
+              <button class="bg-[#747264] hover:bg-[#3C3633] text-white font-medium rounded-lg text-sm px-4 py-2">
+                Add
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product: Sisig -->
+        <div class="max-w-sm bg-white border border-gray-200 rounded-lg shadow-sm">
+          <img src="./image/sisig.jpg" alt="Sisig" class="p-8 rounded-t-lg w-full h-56 object-contain" />
+          <div class="px-5 pb-5">
+            <h5 class="text-xl font-semibold tracking-tight text-[#3C3633]">Sisig</h5>
+            <p class="text-[#747264] text-sm mb-2">Sizzling pork dish with calamansi and chili</p>
+            <div class="flex items-center justify-between">
+              <span class="text-2xl font-bold text-[#3C3633]">₱120</span>
+              <button class="bg-[#747264] hover:bg-[#3C3633] text-white font-medium rounded-lg text-sm px-4 py-2">
+                Add
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product: Adobo -->
+        <div class="max-w-sm bg-white border border-gray-200 rounded-lg shadow-sm">
+          <img src="./image/adobo.png" alt="Adobo" class="p-8 rounded-t-lg w-full h-56 object-contain" />
+          <div class="px-5 pb-5">
+            <h5 class="text-xl font-semibold tracking-tight text-[#3C3633]">Adobo</h5>
+            <p class="text-[#747264] text-sm mb-2">Classic soy-vinegar stewed chicken or pork</p>
+            <div class="flex items-center justify-between">
+              <span class="text-2xl font-bold text-[#3C3633]">₱90</span>
+              <button class="bg-[#747264] hover:bg-[#3C3633] text-white font-medium rounded-lg text-sm px-4 py-2">
+                Add
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product: Lumpia -->
+        <div class="max-w-sm bg-white border border-gray-200 rounded-lg shadow-sm">
+          <img src="./image/lumpia.png" alt="Lumpia" class="p-8 rounded-t-lg w-full h-56 object-contain" />
+          <div class="px-5 pb-5">
+            <h5 class="text-xl font-semibold tracking-tight text-[#3C3633]">Lumpia</h5>
+            <p class="text-[#747264] text-sm mb-2">Crispy spring rolls filled with meat and veggies</p>
+            <div class="flex items-center justify-between">
+              <span class="text-2xl font-bold text-[#3C3633]">₱35</span>
+              <button class="bg-[#747264] hover:bg-[#3C3633] text-white font-medium rounded-lg text-sm px-4 py-2">
+                Add
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product: Bibingka -->
+        <div class="max-w-sm bg-white border border-gray-200 rounded-lg shadow-sm">
+          <img src="./image/bibingka.png" alt="Bibingka" class="p-8 rounded-t-lg w-full h-56 object-contain" />
+          <div class="px-5 pb-5">
+            <h5 class="text-xl font-semibold tracking-tight text-[#3C3633]">Bibingka</h5>
+            <p class="text-[#747264] text-sm mb-2">Soft rice cake cooked in banana leaves</p>
+            <div class="flex items-center justify-between">
+              <span class="text-2xl font-bold text-[#3C3633]">₱50</span>
+              <button class="bg-[#747264] hover:bg-[#3C3633] text-white font-medium rounded-lg text-sm px-4 py-2">
+                Add
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- CART SECTION -->
+    <div class="w-full md:w-80 bg-[#3C3633] rounded-xl p-6 shadow-md">
+      <h2 class="text-3xl font-semibold mb-4 text-center text-[#E0CCBE]">Cart</h2>
+      <ul id="cartItems" class="space-y-3 mb-4 text-[#E0CCBE]">
+        <li class="flex justify-between items-center border-b border-[#E0CCBE] pb-2">
+          <span>Sample Item</span>
+          <span>₱100</span>
+        </li>
+      </ul>
+      <p class="text-xl font-bold text-right text-[#E0CCBE]">Total: ₱0</p>
+      <button
+        class="mt-4 w-full bg-[#747264] hover:bg-[#E0CCBE] hover:text-[#3C3633] text-white rounded-lg px-4 py-2 font-semibold transition">
+        Clear Cart
+      </button>
+    </div>
+  </div>
+
+</body>
+
+</html>
