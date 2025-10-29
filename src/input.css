@@ -1,1 +1,113 @@
 @import "tailwindcss";
+
+@tailwind utilities;
+
+/* ---------------------------
+   Root color variables
+   --------------------------- */
+:root{
+  --bg-main: #EEEDEB;
+  --bg-product: #E0CCBE;
+  --text-dark: #3C3633;
+  --text-muted: #747264;
+}
+
+/* ---------------------------
+   Base styles
+   --------------------------- */
+@layer base {
+  body {
+    @apply bg-[var(--bg-main)] min-h-screen flex flex-col items-center;
+    color: var(--text-dark);
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+                 Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  }
+
+  h1 { @apply text-5xl font-bold text-center mt-8 mb-6 text-[var(--text-dark)]; }
+  h2 { @apply text-3xl font-semibold mb-4 text-center text-[var(--text-dark)]; }
+}
+
+/* ---------------------------
+   Components
+   --------------------------- */
+@layer components {
+
+  /* Sections */
+  .products-section {
+    @apply flex-1 bg-[var(--bg-product)] rounded-2xl p-6 shadow-md;
+  }
+
+  .cart-section {
+    @apply w-full md:w-80 bg-[var(--text-dark)] rounded-2xl p-6 shadow-md;
+  }
+
+  /* Product card */
+  .product-card {
+    @apply max-w-sm bg-white border border-gray-200 rounded-2xl shadow-sm overflow-hidden;
+  }
+
+  .product-image-container {
+    /* fixed size box with rounded corners - top & bottom rounded */
+    @apply w-full h-56 flex items-center justify-center bg-[var(--bg-main)] overflow-hidden rounded-2xl;
+  }
+
+  .product-image {
+    /* image fills container & has rounded corners (top+bottom) */
+    @apply w-full h-full object-cover rounded-2xl transition-transform duration-300;
+  }
+
+  .product-image:hover {
+    @apply scale-105;
+  }
+
+  .product-info {
+    @apply px-5 pb-5;
+  }
+
+  .product-title {
+    @apply text-xl font-semibold tracking-tight text-[var(--text-dark)];
+  }
+
+  .product-description {
+    @apply text-[var(--text-muted)] text-sm mb-2;
+  }
+
+  .product-price {
+    @apply text-2xl font-bold text-[var(--text-dark)];
+  }
+
+  .add-btn {
+    @apply bg-[var(--text-muted)] hover:bg-[var(--text-dark)] text-white font-medium rounded-lg text-sm px-4 py-2;
+  }
+
+  /* Cart */
+  .cart-title {
+    @apply text-3xl font-semibold mb-4 text-center text-[var(--bg-product)];
+  }
+
+  .cart-list {
+    @apply space-y-3 mb-4 text-[var(--bg-product)];
+  }
+
+  .cart-item {
+    @apply flex justify-between items-center border-b border-[var(--bg-product)] pb-2;
+  }
+
+  .cart-total {
+    @apply text-xl font-bold text-right text-[var(--bg-product)];
+  }
+
+  .clear-btn {
+    @apply mt-4 w-full bg-[var(--text-muted)] hover:bg-[var(--bg-product)] hover:text-[var(--text-dark)] 
+           text-white rounded-lg px-4 py-2 font-semibold transition;
+  }
+}
+
+
+@layer utilities {
+ 
+  .img-card-round {
+    @apply rounded-2xl;
+  }
+}
+
